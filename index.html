@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link rel="stylesheet" href="./stylesheet.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <title>Frontend Mentor | Ping coming soon page</title>
+  </head>
+  <body>
+    <main>
+      <section class="top-section">
+        <figure>
+          <img src="./images/logo.svg" alt="" />
+        </figure>
+        <div class="hero-section">
+          <h1>
+            We are launching
+            <span>soon!</span>
+          </h1>
+          <p>Subscribe and get notified</p>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <form action="#" id="inputform">
+          <div>
+            <input
+              type="text"
+              name="Search query"
+              placeholder="Your email address.."
+              aria-label="Search input"
+              id="emailInput"
+              required
+            />
+            <span id="errorMsg" class="error-msg hidden"></span>
+          </div>
+
+          <button
+            type="submit"
+            class="btn btn-notify"
+            aria-label="Action Button"
+          >
+            Notify Me
+          </button>
+        </form>
+      </section>
+
+      <section class="jumbo-section">
+        <figure>
+          <img
+            src="./images/illustration-dashboard.png"
+            alt="Coming Soon Dashboard"
+            width="245"
+          />
+        </figure>
+      </section>
+
+      <section class="bottom-section">
+        <div class="icon-section">
+          <ul>
+            <li>
+              <i class="fa-brands fa-facebook-f"></i>
+            </li>
+            <li>
+              <i class="fa-brands fa-twitter"></i>
+            </li>
+            <li>
+              <i class="fa-brands fa-instagram"></i>
+            </li>
+          </ul>
+        </div>
+        <div class="icon-span">
+          <span>&copy; Copyright Ping. All rights reserved.</span>
+        </div>
+      </section>
+      <footer>
+        <p class="attribution">
+          Challenge by
+          <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">
+            Frontend Mentor
+          </a>
+          . Coded by
+          <a href="#">HakimDamos</a>
+          .
+        </p>
+      </footer>
+    </main>
+    <script src="./page.js"></script>
+  </body>
+</html>
